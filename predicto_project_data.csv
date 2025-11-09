@@ -1,0 +1,501 @@
+project_id,project_name,project_type,scope_complexity,team_size,resource_count,duration_weeks,cost_estimated,actual_cost,actual_duration,success_rate
+1,Project_1,Cybersecurity,Low,5,24,15,10792,11416,14,0.94
+2,Project_2,Web Development,High,7,18,4,27759,27812,5,0.97
+3,Project_3,IoT Implementation,Low,12,11,5,13258,13485,6,0.96
+4,Project_4,Mobile App,High,9,21,11,33290,34243,13,0.95
+5,Project_5,Web Development,Low,10,10,6,13758,12733,4,0.89
+6,Project_6,Mobile App,Low,13,6,22,17746,18693,24,0.94
+7,Project_7,Mobile App,Medium,10,9,7,22658,21429,8,0.93
+8,Project_8,AI/ML,High,10,15,8,32008,30967,9,0.95
+9,Project_9,Cloud Migration,Medium,3,23,4,19435,20677,5,0.91
+10,Project_10,IoT Implementation,High,7,14,10,31945,32049,10,1.0
+11,Project_11,AI/ML,High,11,7,17,33921,34698,18,0.97
+12,Project_12,Data Science,High,11,7,18,33519,33405,17,0.99
+13,Project_13,AI/ML,Low,8,15,11,13133,14901,12,0.86
+14,Project_14,IoT Implementation,Medium,4,12,12,19156,18614,12,0.97
+15,Project_15,Cybersecurity,Medium,8,15,12,20280,22184,10,0.89
+16,Project_16,Web Development,Low,3,5,7,8319,10161,6,0.76
+17,Project_17,Mobile App,Medium,5,20,21,19606,20271,22,0.96
+18,Project_18,Cloud Migration,Low,6,20,18,10880,9873,16,0.9
+19,Project_19,IoT Implementation,High,13,5,14,32011,33413,16,0.94
+20,Project_20,AI/ML,High,8,13,20,31081,30046,22,0.96
+21,Project_21,Mobile App,High,7,16,12,28985,27845,12,0.96
+22,Project_22,Data Science,High,8,21,22,33703,32705,24,0.96
+23,Project_23,Cloud Migration,Low,3,24,7,8350,8506,7,0.98
+24,Project_24,Data Science,Medium,3,13,19,17754,19056,21,0.92
+25,Project_25,Mobile App,Low,14,23,6,17804,18649,6,0.95
+26,Project_26,Web Development,High,13,8,13,30933,29655,12,0.95
+27,Project_27,Cloud Migration,Low,13,18,17,15540,14291,15,0.91
+28,Project_28,Web Development,Medium,11,5,9,20833,21019,11,0.97
+29,Project_29,IoT Implementation,High,13,23,10,30845,30922,12,0.98
+30,Project_30,Cloud Migration,Medium,13,11,14,23368,21884,13,0.93
+31,Project_31,Web Development,Medium,11,19,5,19779,21329,7,0.88
+32,Project_32,IoT Implementation,Low,8,14,13,13100,12680,13,0.97
+33,Project_33,IoT Implementation,Low,11,9,16,13982,13280,14,0.94
+34,Project_34,Data Science,High,9,7,23,33811,35326,21,0.95
+35,Project_35,AI/ML,High,12,12,19,33017,34465,18,0.95
+36,Project_36,Data Science,Low,5,24,14,13429,13283,14,0.99
+37,Project_37,Web Development,High,8,24,20,29674,28905,22,0.96
+38,Project_38,IoT Implementation,High,6,19,9,27336,26275,10,0.95
+39,Project_39,Cybersecurity,Medium,3,16,20,17945,19386,20,0.92
+40,Project_40,IoT Implementation,High,3,22,9,28979,30881,10,0.92
+41,Project_41,Data Science,Low,5,19,21,11388,13291,20,0.83
+42,Project_42,Data Science,High,6,5,5,30941,32419,3,0.91
+43,Project_43,AI/ML,Medium,9,23,7,18403,18888,6,0.96
+44,Project_44,AI/ML,High,5,23,16,29119,28570,17,0.97
+45,Project_45,Web Development,Medium,7,6,6,21116,20861,7,0.97
+46,Project_46,Mobile App,High,11,20,14,32476,31546,12,0.96
+47,Project_47,Cloud Migration,Medium,9,6,4,20649,22278,5,0.9
+48,Project_48,Web Development,High,14,5,19,34186,34623,21,0.98
+49,Project_49,Mobile App,Medium,6,14,19,21122,22824,17,0.91
+50,Project_50,IoT Implementation,Medium,10,14,5,22149,21687,4,0.96
+51,Project_51,Cybersecurity,Medium,13,7,7,23903,24657,6,0.95
+52,Project_52,Cloud Migration,Low,3,5,22,14455,13362,23,0.92
+53,Project_53,AI/ML,Low,4,10,19,10541,12434,18,0.82
+54,Project_54,Web Development,High,3,9,18,28784,29454,17,0.97
+55,Project_55,Cloud Migration,Low,8,7,19,16510,17824,19,0.92
+56,Project_56,Cybersecurity,High,5,14,20,28053,29091,19,0.96
+57,Project_57,Data Science,Low,11,18,11,16212,16720,9,0.95
+58,Project_58,Cloud Migration,Medium,9,22,9,22254,23974,11,0.9
+59,Project_59,Mobile App,High,10,23,5,32339,32338,6,0.98
+60,Project_60,Data Science,High,3,19,20,28761,30419,21,0.94
+61,Project_61,AI/ML,Medium,5,7,22,22094,23164,24,0.94
+62,Project_62,Cloud Migration,Low,3,21,6,13007,11954,4,0.89
+63,Project_63,Data Science,High,13,19,16,31491,30140,16,0.96
+64,Project_64,Cloud Migration,High,5,22,8,29015,28174,9,0.96
+65,Project_65,Cloud Migration,Low,6,5,17,13603,12108,19,0.88
+66,Project_66,IoT Implementation,Medium,9,15,17,20249,19705,18,0.97
+67,Project_67,IoT Implementation,High,8,22,22,30254,30790,24,0.97
+68,Project_68,Data Science,Low,7,19,10,11617,12425,10,0.93
+69,Project_69,Web Development,Low,6,22,18,15439,14162,17,0.91
+70,Project_70,Mobile App,Medium,8,6,10,18226,19102,10,0.95
+71,Project_71,AI/ML,Medium,13,17,9,23884,24596,10,0.96
+72,Project_72,AI/ML,High,11,22,12,33024,33859,10,0.96
+73,Project_73,AI/ML,Medium,13,21,4,22639,21490,2,0.9
+74,Project_74,Mobile App,Medium,6,6,15,22436,22083,16,0.98
+75,Project_75,Cybersecurity,Medium,13,18,22,24889,24202,22,0.97
+76,Project_76,Web Development,Medium,11,20,18,23780,22440,19,0.94
+77,Project_77,AI/ML,Medium,10,22,16,23577,22669,15,0.96
+78,Project_78,Cybersecurity,Low,7,24,16,14388,16269,15,0.86
+79,Project_79,Cloud Migration,Medium,9,13,4,22456,21479,3,0.93
+80,Project_80,Mobile App,Medium,11,24,16,24763,25363,17,0.97
+81,Project_81,Cybersecurity,Medium,14,11,5,25159,24763,6,0.96
+82,Project_82,Web Development,High,12,19,7,32832,32830,9,0.97
+83,Project_83,Cybersecurity,Medium,14,24,21,26467,25830,20,0.97
+84,Project_84,AI/ML,High,10,16,16,31466,30685,16,0.98
+85,Project_85,Cybersecurity,Medium,5,17,19,18493,19817,18,0.92
+86,Project_86,AI/ML,Medium,3,6,22,19077,19916,20,0.95
+87,Project_87,Cybersecurity,Medium,9,15,16,20589,19303,16,0.94
+88,Project_88,Cybersecurity,High,10,24,21,30529,30761,22,0.99
+89,Project_89,Cybersecurity,Low,5,11,20,15494,15449,22,0.99
+90,Project_90,Data Science,Medium,13,12,23,23482,25282,23,0.92
+91,Project_91,AI/ML,Low,6,16,6,12442,11485,4,0.89
+92,Project_92,Web Development,Low,9,8,4,10902,10503,4,0.96
+93,Project_93,IoT Implementation,Medium,10,22,7,20925,20626,9,0.96
+94,Project_94,IoT Implementation,High,10,6,18,32813,34133,16,0.95
+95,Project_95,Mobile App,Low,13,22,22,17447,16140,20,0.92
+96,Project_96,AI/ML,Medium,12,7,16,22816,23451,14,0.96
+97,Project_97,AI/ML,High,5,8,4,28462,29185,3,0.95
+98,Project_98,Mobile App,Medium,8,6,5,21055,21257,3,0.95
+99,Project_99,AI/ML,Medium,8,14,4,18780,19910,5,0.91
+100,Project_100,Data Science,Medium,3,15,20,19674,18452,19,0.93
+101,Project_101,Cybersecurity,Low,3,17,21,11209,12896,19,0.84
+102,Project_102,Cybersecurity,High,4,8,4,25620,24956,6,0.92
+103,Project_103,Cloud Migration,Low,4,20,8,11982,12517,10,0.93
+104,Project_104,Cybersecurity,Low,8,13,12,13491,12687,11,0.93
+105,Project_105,AI/ML,Medium,5,16,23,22655,24383,25,0.92
+106,Project_106,Data Science,Low,7,20,18,15973,17655,20,0.88
+107,Project_107,IoT Implementation,Low,12,13,23,17723,17602,25,0.98
+108,Project_108,Cloud Migration,Low,8,5,17,12196,11510,16,0.94
+109,Project_109,AI/ML,Low,13,12,12,17958,19521,13,0.9
+110,Project_110,IoT Implementation,High,4,5,12,28626,27960,12,0.98
+111,Project_111,Cybersecurity,Medium,11,12,6,23442,24852,8,0.91
+112,Project_112,Cloud Migration,Low,11,12,8,15801,17682,9,0.87
+113,Project_113,Mobile App,High,13,23,14,34532,34409,16,0.98
+114,Project_114,Cloud Migration,Medium,8,21,13,22699,24420,13,0.92
+115,Project_115,Data Science,Low,5,17,21,11692,11667,22,0.99
+116,Project_116,Mobile App,High,13,9,12,30976,32758,10,0.93
+117,Project_117,Mobile App,High,3,24,11,26227,26056,9,0.98
+118,Project_118,Cloud Migration,Low,9,14,18,14840,14275,18,0.96
+119,Project_119,Mobile App,High,11,20,4,29397,29145,6,0.94
+120,Project_120,AI/ML,Medium,6,15,22,20475,21382,22,0.96
+121,Project_121,Data Science,Medium,12,14,14,21971,23740,16,0.91
+122,Project_122,Cloud Migration,Low,14,5,18,15314,13878,18,0.91
+123,Project_123,Data Science,High,8,14,21,32825,34658,23,0.93
+124,Project_124,Cloud Migration,High,3,14,5,25511,25933,6,0.96
+125,Project_125,IoT Implementation,Medium,9,19,21,21703,20811,22,0.95
+126,Project_126,Web Development,Low,8,21,9,13257,13806,9,0.96
+127,Project_127,AI/ML,Medium,7,12,15,20144,20275,15,0.99
+128,Project_128,Mobile App,High,6,13,18,27963,27050,16,0.96
+129,Project_129,AI/ML,Low,6,13,17,15393,16259,18,0.94
+130,Project_130,Cybersecurity,Low,10,20,7,13330,13234,7,0.99
+131,Project_131,Web Development,Low,6,8,9,11401,10501,10,0.91
+132,Project_132,Cloud Migration,Medium,4,12,7,18293,17721,8,0.95
+133,Project_133,AI/ML,Low,10,19,10,13808,13601,12,0.97
+134,Project_134,Web Development,Low,9,6,6,13532,13344,5,0.97
+135,Project_135,IoT Implementation,Medium,10,19,6,21242,21280,6,1.0
+136,Project_136,IoT Implementation,Low,8,20,6,15381,16591,7,0.9
+137,Project_137,Data Science,High,13,22,22,32693,31452,21,0.96
+138,Project_138,Mobile App,Medium,11,7,6,21133,21092,5,0.98
+139,Project_139,Cloud Migration,Medium,11,8,7,23485,23896,7,0.98
+140,Project_140,AI/ML,Medium,5,20,22,21479,21477,22,1.0
+141,Project_141,IoT Implementation,High,7,5,13,31304,29850,13,0.95
+142,Project_142,IoT Implementation,Medium,7,14,10,21847,21026,11,0.95
+143,Project_143,Web Development,Low,3,13,19,10121,9357,19,0.92
+144,Project_144,Web Development,Medium,12,17,4,21284,22184,5,0.93
+145,Project_145,Data Science,High,11,17,9,33482,33915,9,0.99
+146,Project_146,Mobile App,High,9,19,9,31512,32802,10,0.95
+147,Project_147,Mobile App,Medium,4,24,13,19841,20375,14,0.97
+148,Project_148,AI/ML,Low,7,20,12,12494,11964,11,0.95
+149,Project_149,Cybersecurity,Low,9,19,16,13365,12990,15,0.97
+150,Project_150,Cybersecurity,Medium,10,8,7,23035,23824,7,0.97
+151,Project_151,Cloud Migration,High,11,20,23,32687,32534,21,0.99
+152,Project_152,Cybersecurity,Low,14,8,7,15629,15311,5,0.95
+153,Project_153,Mobile App,Medium,5,17,23,20006,19155,21,0.95
+154,Project_154,Data Science,Medium,14,11,8,21903,21648,7,0.98
+155,Project_155,AI/ML,High,12,14,5,30149,30214,6,0.98
+156,Project_156,Web Development,Medium,14,22,20,25038,24718,21,0.98
+157,Project_157,Cloud Migration,Medium,8,18,22,20245,20002,24,0.98
+158,Project_158,Mobile App,High,3,10,10,27497,26603,8,0.95
+159,Project_159,IoT Implementation,Low,9,19,8,15132,13679,8,0.9
+160,Project_160,Cybersecurity,Low,11,21,17,14890,15361,16,0.96
+161,Project_161,AI/ML,High,10,18,19,31572,31147,19,0.99
+162,Project_162,Data Science,Medium,4,17,14,18481,17405,12,0.93
+163,Project_163,Data Science,Medium,6,23,4,19944,18751,6,0.89
+164,Project_164,AI/ML,Low,13,18,6,17433,18898,8,0.88
+165,Project_165,Data Science,Medium,10,23,14,23519,22755,15,0.96
+166,Project_166,Data Science,Low,12,5,19,16256,15565,21,0.95
+167,Project_167,Web Development,High,14,12,18,36654,37498,19,0.97
+168,Project_168,Web Development,Low,6,16,6,14447,13266,4,0.88
+169,Project_169,Cybersecurity,High,8,9,5,32136,32413,4,0.97
+170,Project_170,Cloud Migration,Medium,9,19,13,20158,19965,14,0.98
+171,Project_171,Cybersecurity,Low,9,19,19,13633,14791,17,0.9
+172,Project_172,Mobile App,Low,14,14,15,16454,18443,15,0.88
+173,Project_173,Web Development,High,3,9,8,26724,25926,9,0.96
+174,Project_174,Cybersecurity,High,13,13,4,34178,34433,2,0.94
+175,Project_175,Mobile App,High,6,6,11,28938,27896,12,0.95
+176,Project_176,Web Development,High,12,23,12,34406,34931,13,0.98
+177,Project_177,Cloud Migration,Low,7,10,6,11400,12120,8,0.9
+178,Project_178,Data Science,Low,6,22,13,10354,10526,11,0.97
+179,Project_179,Mobile App,Low,6,8,12,11492,12178,12,0.94
+180,Project_180,Cybersecurity,High,7,24,4,29733,31179,3,0.93
+181,Project_181,Cloud Migration,Low,4,7,16,13105,13523,17,0.96
+182,Project_182,Mobile App,Medium,13,12,22,23920,25353,21,0.94
+183,Project_183,Web Development,Low,13,10,13,16595,16807,14,0.98
+184,Project_184,Data Science,High,8,16,14,30767,30573,15,0.99
+185,Project_185,AI/ML,High,5,24,12,29059,30841,13,0.93
+186,Project_186,Web Development,High,6,13,16,31657,33651,15,0.93
+187,Project_187,AI/ML,Medium,5,13,4,19807,21379,4,0.92
+188,Project_188,Cybersecurity,Low,4,14,21,11644,12895,23,0.88
+189,Project_189,Data Science,High,5,24,15,30632,29359,13,0.95
+190,Project_190,Data Science,High,14,11,10,34466,33219,10,0.96
+191,Project_191,Web Development,Medium,7,11,15,22152,20771,16,0.93
+192,Project_192,Cybersecurity,Medium,9,11,5,22175,22902,4,0.95
+193,Project_193,AI/ML,Low,13,20,18,14588,14139,19,0.96
+194,Project_194,Cloud Migration,Medium,8,22,15,18945,18006,16,0.94
+195,Project_195,AI/ML,Medium,3,18,8,16444,18131,7,0.88
+196,Project_196,IoT Implementation,Low,14,8,11,16448,18430,13,0.86
+197,Project_197,Web Development,Low,6,15,12,13791,14604,14,0.92
+198,Project_198,IoT Implementation,Low,4,21,14,12703,12838,13,0.98
+199,Project_199,AI/ML,Low,14,9,5,14159,15459,6,0.89
+200,Project_200,Mobile App,Low,5,5,21,12094,12307,20,0.98
+201,Project_201,Data Science,High,8,7,9,30297,30914,7,0.96
+202,Project_202,Mobile App,Low,8,13,12,14673,14986,13,0.97
+203,Project_203,Cybersecurity,Medium,4,17,21,18076,19329,19,0.92
+204,Project_204,IoT Implementation,Medium,6,16,15,19320,18712,16,0.96
+205,Project_205,Cloud Migration,High,14,21,13,34035,32842,12,0.96
+206,Project_206,Web Development,Low,6,13,17,14184,14840,15,0.94
+207,Project_207,AI/ML,Medium,8,23,20,20177,21876,18,0.91
+208,Project_208,IoT Implementation,Medium,9,8,6,22743,21988,5,0.95
+209,Project_209,AI/ML,High,11,5,4,28979,30483,2,0.9
+210,Project_210,Cloud Migration,High,12,5,23,33782,33710,23,1.0
+211,Project_211,Cybersecurity,Medium,12,16,18,23414,24172,18,0.97
+212,Project_212,AI/ML,High,5,19,14,27431,28307,14,0.97
+213,Project_213,Web Development,High,9,23,17,34046,35781,19,0.94
+214,Project_214,Data Science,High,9,5,7,29812,29866,9,0.97
+215,Project_215,Cybersecurity,High,14,16,15,33162,32928,14,0.99
+216,Project_216,Cybersecurity,Medium,14,24,12,22082,21378,12,0.97
+217,Project_217,Mobile App,Medium,10,19,20,23186,24531,20,0.94
+218,Project_218,AI/ML,Medium,9,12,10,22542,22886,9,0.97
+219,Project_219,Web Development,Low,5,24,23,11132,13121,23,0.82
+220,Project_220,Cybersecurity,Low,8,9,11,15918,17795,9,0.86
+221,Project_221,Data Science,High,6,15,15,28865,27906,13,0.95
+222,Project_222,Mobile App,Medium,10,18,20,24146,23378,21,0.96
+223,Project_223,Web Development,Medium,3,17,4,18464,18323,4,0.99
+224,Project_224,Cybersecurity,Medium,10,24,16,23228,23555,16,0.99
+225,Project_225,Mobile App,Low,12,18,11,15789,17025,10,0.91
+226,Project_226,Cybersecurity,Low,10,5,14,15265,14757,13,0.96
+227,Project_227,AI/ML,Low,6,8,18,15330,17212,19,0.87
+228,Project_228,Web Development,High,6,9,20,29966,29189,18,0.96
+229,Project_229,AI/ML,Medium,10,15,8,23523,23845,7,0.97
+230,Project_230,IoT Implementation,High,10,22,20,32842,33835,22,0.96
+231,Project_231,IoT Implementation,Medium,5,24,20,20024,20919,21,0.95
+232,Project_232,IoT Implementation,Low,5,12,7,12127,10927,5,0.87
+233,Project_233,IoT Implementation,Low,5,17,7,10714,11960,5,0.86
+234,Project_234,Data Science,Low,3,16,15,12399,14145,14,0.85
+235,Project_235,Web Development,High,12,13,5,29930,30832,4,0.95
+236,Project_236,Web Development,Medium,13,21,18,23778,22976,17,0.96
+237,Project_237,Mobile App,High,4,9,21,27338,26420,21,0.97
+238,Project_238,Data Science,Low,13,22,14,18027,16828,13,0.93
+239,Project_239,AI/ML,Low,5,12,9,11380,11955,8,0.94
+240,Project_240,IoT Implementation,Low,4,22,9,9645,11336,9,0.82
+241,Project_241,IoT Implementation,Medium,6,20,4,17096,16624,5,0.95
+242,Project_242,Cybersecurity,High,11,5,12,31063,32192,14,0.95
+243,Project_243,Cloud Migration,High,9,15,18,33240,35046,18,0.95
+244,Project_244,Cloud Migration,High,8,14,18,31960,31070,19,0.97
+245,Project_245,IoT Implementation,Low,12,12,5,15257,15466,5,0.99
+246,Project_246,IoT Implementation,Medium,5,11,8,17173,18028,8,0.95
+247,Project_247,Web Development,Medium,10,7,9,23337,22181,8,0.94
+248,Project_248,Data Science,Medium,14,5,20,23247,24301,20,0.95
+249,Project_249,Cybersecurity,Medium,6,18,14,21629,21560,13,0.99
+250,Project_250,Cloud Migration,Low,10,5,7,12205,11593,6,0.94
+251,Project_251,AI/ML,High,6,11,6,26852,26719,6,1.0
+252,Project_252,Mobile App,High,5,5,23,30890,30865,22,0.99
+253,Project_253,IoT Implementation,High,4,24,20,29714,31560,20,0.94
+254,Project_254,AI/ML,Medium,3,17,5,18803,20634,7,0.86
+255,Project_255,Data Science,Low,14,6,4,13802,12382,2,0.85
+256,Project_256,IoT Implementation,Low,9,19,12,13842,15564,13,0.87
+257,Project_257,AI/ML,Medium,7,6,14,18383,19227,12,0.94
+258,Project_258,Data Science,Medium,11,18,9,23310,24208,9,0.96
+259,Project_259,Cloud Migration,Low,4,20,4,10744,9785,2,0.86
+260,Project_260,Web Development,Low,14,20,14,18362,17917,14,0.98
+261,Project_261,Web Development,High,4,24,11,28223,27522,13,0.96
+262,Project_262,AI/ML,High,4,12,7,26896,28853,6,0.91
+263,Project_263,Mobile App,High,5,18,16,27166,25703,16,0.95
+264,Project_264,IoT Implementation,High,12,14,9,32113,33984,9,0.94
+265,Project_265,Web Development,Low,5,13,6,10127,8880,5,0.86
+266,Project_266,AI/ML,High,6,11,11,31363,32806,12,0.94
+267,Project_267,Cybersecurity,High,5,8,23,29114,28735,24,0.98
+268,Project_268,Cloud Migration,Medium,8,17,18,22684,22906,17,0.98
+269,Project_269,Cloud Migration,Medium,13,15,13,24113,24257,12,0.99
+270,Project_270,Web Development,Low,11,9,10,14363,15015,9,0.94
+271,Project_271,Cybersecurity,High,6,8,21,29447,30625,22,0.96
+272,Project_272,Cybersecurity,High,5,20,21,31538,30227,22,0.95
+273,Project_273,Web Development,Medium,14,15,11,22011,21557,12,0.97
+274,Project_274,Cybersecurity,High,6,7,23,31226,32536,25,0.95
+275,Project_275,AI/ML,Low,10,17,10,13697,13429,8,0.96
+276,Project_276,IoT Implementation,Medium,9,21,9,22516,21038,9,0.93
+277,Project_277,Web Development,Low,3,17,13,10447,12115,12,0.83
+278,Project_278,AI/ML,Low,8,21,6,14877,14190,8,0.92
+279,Project_279,Cloud Migration,Low,10,24,23,16231,15148,21,0.92
+280,Project_280,Cloud Migration,Medium,4,18,16,18414,17752,15,0.96
+281,Project_281,AI/ML,Medium,12,14,9,21979,23030,8,0.94
+282,Project_282,Cloud Migration,Low,8,15,13,14780,16502,14,0.88
+283,Project_283,Mobile App,Low,14,17,22,20066,20971,22,0.95
+284,Project_284,AI/ML,High,13,9,23,33176,33945,22,0.97
+285,Project_285,IoT Implementation,Medium,13,17,11,23690,24458,9,0.95
+286,Project_286,Mobile App,Medium,9,10,12,20126,20087,10,0.98
+287,Project_287,Data Science,High,9,12,9,30466,30638,9,0.99
+288,Project_288,Cloud Migration,Low,5,18,15,10083,10507,17,0.94
+289,Project_289,Data Science,Medium,3,18,16,17556,18335,16,0.96
+290,Project_290,Cybersecurity,High,3,12,4,27690,28344,5,0.95
+291,Project_291,IoT Implementation,High,5,6,12,27286,27582,13,0.98
+292,Project_292,AI/ML,Low,11,11,10,17118,17342,8,0.97
+293,Project_293,Data Science,Medium,6,24,8,20860,22119,7,0.93
+294,Project_294,AI/ML,Medium,5,24,22,18290,18887,20,0.96
+295,Project_295,Data Science,Medium,14,5,4,21096,19982,3,0.92
+296,Project_296,Cybersecurity,High,7,16,10,29037,28115,11,0.96
+297,Project_297,Mobile App,Medium,7,9,8,18329,17946,8,0.98
+298,Project_298,Data Science,High,4,23,18,30142,31912,20,0.93
+299,Project_299,Mobile App,High,14,10,23,33683,33139,25,0.98
+300,Project_300,Cybersecurity,High,8,10,9,30445,31732,8,0.95
+301,Project_301,Cloud Migration,Low,10,15,9,12186,12677,10,0.95
+302,Project_302,Mobile App,Low,5,19,11,9660,9677,13,0.98
+303,Project_303,Cloud Migration,Low,3,12,4,10225,8988,5,0.85
+304,Project_304,Cybersecurity,Medium,5,19,23,22167,21520,23,0.97
+305,Project_305,Data Science,High,13,22,22,36250,36110,20,0.99
+306,Project_306,Data Science,Medium,14,21,7,25473,24608,9,0.94
+307,Project_307,AI/ML,Low,8,24,9,13206,14882,8,0.86
+308,Project_308,Web Development,Low,10,23,11,12602,12628,9,0.98
+309,Project_309,IoT Implementation,Medium,10,10,10,19206,19772,11,0.96
+310,Project_310,Web Development,Medium,10,23,15,23424,25290,13,0.91
+311,Project_311,Web Development,High,14,7,14,35951,34484,15,0.95
+312,Project_312,Cybersecurity,Low,3,23,20,10182,8759,22,0.85
+313,Project_313,Data Science,High,8,19,7,29555,30742,5,0.93
+314,Project_314,Data Science,Medium,5,6,18,20780,20438,19,0.98
+315,Project_315,Data Science,Medium,10,20,13,24098,23575,11,0.96
+316,Project_316,IoT Implementation,Medium,12,16,5,21177,20985,3,0.95
+317,Project_317,AI/ML,Medium,14,14,8,22698,22641,9,0.98
+318,Project_318,Web Development,Low,9,14,10,12438,12495,12,0.98
+319,Project_319,Cybersecurity,Medium,4,18,19,18950,19711,18,0.95
+320,Project_320,Web Development,Medium,9,15,8,21069,22602,10,0.9
+321,Project_321,Cloud Migration,Low,12,18,13,17226,17325,15,0.98
+322,Project_322,Data Science,High,8,8,20,30449,29459,18,0.96
+323,Project_323,Web Development,High,10,22,13,31515,30557,14,0.96
+324,Project_324,Web Development,High,3,21,4,25470,26730,4,0.95
+325,Project_325,Cybersecurity,Low,4,8,23,11033,10693,23,0.97
+326,Project_326,Mobile App,Low,9,11,5,12677,11661,5,0.92
+327,Project_327,IoT Implementation,Medium,5,21,10,18970,19402,10,0.98
+328,Project_328,Cybersecurity,Medium,5,8,17,20815,21194,19,0.97
+329,Project_329,IoT Implementation,High,5,8,17,31295,30851,18,0.98
+330,Project_330,Cloud Migration,Medium,5,13,13,20104,21964,14,0.9
+331,Project_331,Cloud Migration,High,4,19,11,26580,25761,12,0.96
+332,Project_332,Data Science,Low,5,13,14,13908,15248,14,0.9
+333,Project_333,Web Development,Low,5,14,12,11507,10463,13,0.9
+334,Project_334,Cybersecurity,Low,11,13,4,14383,13013,6,0.85
+335,Project_335,AI/ML,Medium,8,23,11,22999,22604,12,0.97
+336,Project_336,Cybersecurity,Low,14,14,11,18739,18226,10,0.96
+337,Project_337,AI/ML,High,4,11,14,29410,29926,13,0.98
+338,Project_338,Mobile App,Low,4,16,6,9314,8194,5,0.86
+339,Project_339,IoT Implementation,High,7,24,21,32067,31759,19,0.98
+340,Project_340,AI/ML,High,6,22,15,28403,28680,15,0.99
+341,Project_341,Data Science,Low,4,14,11,13597,13741,13,0.97
+342,Project_342,Web Development,Medium,13,22,16,21174,20636,15,0.97
+343,Project_343,Cybersecurity,Medium,5,24,8,19004,18105,7,0.94
+344,Project_344,Web Development,High,4,5,15,27952,27692,13,0.98
+345,Project_345,Web Development,High,10,18,18,30593,30959,17,0.98
+346,Project_346,Cloud Migration,Medium,12,21,19,23826,25574,20,0.92
+347,Project_347,Mobile App,Low,4,14,8,10860,11236,9,0.95
+348,Project_348,AI/ML,Low,3,10,15,13178,13903,17,0.93
+349,Project_349,AI/ML,Low,6,5,20,15736,15529,21,0.98
+350,Project_350,Cybersecurity,High,7,19,19,28952,30120,17,0.95
+351,Project_351,Mobile App,High,13,16,18,33379,32656,18,0.98
+352,Project_352,Mobile App,Medium,10,21,20,22083,22296,19,0.99
+353,Project_353,Cybersecurity,Medium,5,8,13,19960,21774,14,0.9
+354,Project_354,IoT Implementation,Medium,11,20,18,20865,21138,17,0.98
+355,Project_355,Web Development,Medium,6,7,10,19236,19029,11,0.98
+356,Project_356,AI/ML,Low,6,11,16,11576,11937,14,0.96
+357,Project_357,Cybersecurity,Low,5,12,14,13062,13601,12,0.94
+358,Project_358,Cybersecurity,Medium,8,11,19,20849,21999,18,0.94
+359,Project_359,Web Development,High,4,16,18,31021,31299,20,0.98
+360,Project_360,Cybersecurity,Low,12,19,16,15969,15002,18,0.93
+361,Project_361,Data Science,Low,14,23,6,14155,15994,6,0.87
+362,Project_362,Cybersecurity,Medium,6,11,17,20443,18992,18,0.92
+363,Project_363,Web Development,Medium,11,15,12,24657,25763,12,0.96
+364,Project_364,IoT Implementation,Low,7,17,17,15090,14370,18,0.95
+365,Project_365,Cloud Migration,High,6,18,7,29714,30944,9,0.93
+366,Project_366,Web Development,Medium,9,24,15,23003,22439,17,0.96
+367,Project_367,Cloud Migration,Low,5,21,14,10122,11678,15,0.84
+368,Project_368,Web Development,High,3,6,22,28821,30783,23,0.93
+369,Project_369,Data Science,High,5,15,17,27432,27840,19,0.97
+370,Project_370,AI/ML,Low,10,12,10,16206,16928,8,0.94
+371,Project_371,AI/ML,Medium,12,19,13,22594,23515,15,0.94
+372,Project_372,Cloud Migration,High,8,16,4,28645,29275,3,0.95
+373,Project_373,IoT Implementation,Low,12,5,17,16830,15362,18,0.91
+374,Project_374,IoT Implementation,High,9,19,21,34243,35544,20,0.96
+375,Project_375,IoT Implementation,Medium,13,8,9,21879,20629,11,0.92
+376,Project_376,Cloud Migration,Low,12,5,11,15094,15181,10,0.99
+377,Project_377,Data Science,Medium,5,10,11,17086,19025,13,0.87
+378,Project_378,AI/ML,Medium,5,6,10,16713,16959,9,0.98
+379,Project_379,IoT Implementation,Medium,9,7,16,22196,21474,14,0.95
+380,Project_380,AI/ML,High,5,21,15,30356,31690,16,0.95
+381,Project_381,IoT Implementation,Low,7,7,10,10985,12309,12,0.86
+382,Project_382,IoT Implementation,Low,11,17,13,15831,15257,12,0.96
+383,Project_383,Cloud Migration,High,3,23,5,27650,28177,7,0.94
+384,Project_384,Web Development,High,8,20,4,30750,31865,3,0.94
+385,Project_385,Data Science,Medium,13,21,12,23743,23878,12,0.99
+386,Project_386,Mobile App,High,10,12,14,33322,33642,15,0.98
+387,Project_387,IoT Implementation,High,7,5,23,32202,32748,24,0.98
+388,Project_388,Data Science,Low,14,16,8,14862,13837,10,0.91
+389,Project_389,Data Science,High,5,9,12,29690,31524,12,0.94
+390,Project_390,Cloud Migration,Medium,9,6,13,19723,21213,15,0.91
+391,Project_391,IoT Implementation,Medium,14,9,15,21771,20301,16,0.93
+392,Project_392,Cloud Migration,High,12,6,7,31674,31428,7,0.99
+393,Project_393,Mobile App,Medium,13,7,20,22033,23579,20,0.93
+394,Project_394,Cloud Migration,Medium,5,8,11,20019,19258,13,0.94
+395,Project_395,Cloud Migration,Medium,11,23,23,21272,22411,25,0.94
+396,Project_396,IoT Implementation,High,12,7,15,31398,30803,14,0.97
+397,Project_397,Cybersecurity,Low,9,10,18,13457,12488,17,0.92
+398,Project_398,Cloud Migration,High,12,13,17,31747,30452,17,0.96
+399,Project_399,Web Development,High,12,16,4,31125,30714,4,0.99
+400,Project_400,Cloud Migration,High,6,17,6,28217,26936,6,0.95
+401,Project_401,Cybersecurity,High,4,15,12,28023,27499,11,0.97
+402,Project_402,AI/ML,Medium,6,13,16,20771,20275,16,0.98
+403,Project_403,Cybersecurity,High,9,19,8,30733,32409,8,0.95
+404,Project_404,Data Science,Low,8,21,5,13041,13394,5,0.97
+405,Project_405,Data Science,Low,12,20,4,16978,17707,6,0.91
+406,Project_406,Mobile App,Low,7,9,14,13991,14988,15,0.92
+407,Project_407,IoT Implementation,Low,11,11,17,18143,18166,19,0.99
+408,Project_408,Web Development,Medium,12,7,20,22155,20962,18,0.94
+409,Project_409,IoT Implementation,Low,3,20,16,9902,11126,18,0.86
+410,Project_410,Mobile App,Low,6,12,21,12943,13349,21,0.97
+411,Project_411,Mobile App,Low,14,24,18,16998,18126,17,0.93
+412,Project_412,Web Development,Low,11,11,13,14687,16463,14,0.87
+413,Project_413,Cybersecurity,Medium,7,18,13,20332,20686,14,0.97
+414,Project_414,Web Development,Low,5,6,23,15602,17490,21,0.87
+415,Project_415,Cybersecurity,Medium,14,20,22,23527,22196,22,0.94
+416,Project_416,IoT Implementation,Low,10,15,12,13144,11648,13,0.88
+417,Project_417,Data Science,Medium,11,14,6,23536,23506,7,0.98
+418,Project_418,Mobile App,Low,6,11,20,12890,11678,22,0.9
+419,Project_419,IoT Implementation,High,11,20,18,32714,32310,20,0.98
+420,Project_420,IoT Implementation,Medium,12,7,10,24726,24761,12,0.98
+421,Project_421,Cloud Migration,Low,3,5,20,9801,9911,18,0.98
+422,Project_422,Data Science,Medium,7,14,8,18512,18624,6,0.97
+423,Project_423,AI/ML,High,12,18,8,32538,32642,10,0.97
+424,Project_424,IoT Implementation,Medium,14,17,6,21592,21313,5,0.97
+425,Project_425,Mobile App,Medium,8,7,12,21061,21385,12,0.98
+426,Project_426,Mobile App,Low,6,19,23,16230,14913,23,0.92
+427,Project_427,AI/ML,Low,3,13,11,13270,13770,11,0.96
+428,Project_428,Web Development,Low,4,22,5,9582,8324,3,0.83
+429,Project_429,Cloud Migration,Low,8,7,19,11948,11281,18,0.94
+430,Project_430,Cybersecurity,High,4,18,14,29186,30911,16,0.93
+431,Project_431,Mobile App,High,5,24,4,30070,31136,6,0.91
+432,Project_432,Data Science,Low,3,9,9,12903,12279,9,0.95
+433,Project_433,Cloud Migration,High,12,19,22,35132,37039,24,0.94
+434,Project_434,Data Science,Medium,4,8,8,19721,19698,8,1.0
+435,Project_435,AI/ML,High,13,16,6,34671,36184,5,0.94
+436,Project_436,Web Development,High,6,7,6,28005,27521,6,0.98
+437,Project_437,Web Development,Medium,4,18,16,19330,18973,17,0.98
+438,Project_438,IoT Implementation,Medium,7,18,9,21658,20958,10,0.96
+439,Project_439,IoT Implementation,Low,8,21,7,13589,14890,9,0.88
+440,Project_440,Mobile App,High,8,7,21,29278,30495,20,0.95
+441,Project_441,IoT Implementation,Medium,7,23,14,20036,21638,14,0.92
+442,Project_442,Data Science,Medium,4,7,18,19256,20405,20,0.93
+443,Project_443,IoT Implementation,High,11,22,4,32552,32505,5,0.97
+444,Project_444,Mobile App,High,13,6,20,32714,32272,18,0.98
+445,Project_445,IoT Implementation,High,13,5,19,36301,36714,19,0.99
+446,Project_446,Mobile App,Medium,14,20,19,24670,24209,21,0.97
+447,Project_447,AI/ML,Low,11,5,8,15645,16127,8,0.97
+448,Project_448,Cybersecurity,Medium,13,22,4,24668,26107,4,0.94
+449,Project_449,AI/ML,High,8,5,15,28832,28122,17,0.96
+450,Project_450,Cloud Migration,Medium,12,9,15,22827,24504,16,0.92
+451,Project_451,IoT Implementation,High,13,21,13,33111,34033,14,0.96
+452,Project_452,Data Science,Medium,12,15,21,25531,25795,22,0.98
+453,Project_453,AI/ML,High,3,21,19,28224,27945,17,0.98
+454,Project_454,Cloud Migration,Medium,8,18,4,21346,22462,3,0.92
+455,Project_455,AI/ML,High,5,6,12,31020,31569,10,0.97
+456,Project_456,AI/ML,Medium,9,13,22,20079,19920,24,0.98
+457,Project_457,Cloud Migration,Medium,6,10,18,21299,20365,19,0.95
+458,Project_458,AI/ML,High,5,10,16,31162,32981,15,0.94
+459,Project_459,Cybersecurity,High,5,21,9,30870,32600,7,0.92
+460,Project_460,Web Development,Low,9,19,17,13487,12839,18,0.95
+461,Project_461,AI/ML,Medium,11,11,14,20486,21562,14,0.95
+462,Project_462,IoT Implementation,Low,8,18,4,13097,13009,5,0.97
+463,Project_463,Mobile App,High,12,21,12,34647,35919,10,0.95
+464,Project_464,Data Science,Medium,7,16,13,21521,22046,14,0.97
+465,Project_465,Mobile App,High,4,6,22,30269,30672,23,0.98
+466,Project_466,Cybersecurity,Low,6,8,9,14707,16205,8,0.89
+467,Project_467,Web Development,High,9,11,5,29883,29701,5,0.99
+468,Project_468,AI/ML,Medium,14,6,13,24969,26671,12,0.92
+469,Project_469,Data Science,Medium,10,7,6,23577,23669,8,0.96
+470,Project_470,Data Science,Medium,9,24,15,20168,19626,14,0.97
+471,Project_471,IoT Implementation,Low,13,6,15,15107,15918,14,0.94
+472,Project_472,Cloud Migration,High,3,17,14,29626,28133,12,0.94
+473,Project_473,IoT Implementation,High,14,19,12,34923,34775,10,0.98
+474,Project_474,IoT Implementation,Medium,6,16,5,21301,19876,7,0.89
+475,Project_475,IoT Implementation,High,14,7,19,33809,35292,19,0.96
+476,Project_476,IoT Implementation,High,3,5,7,28523,29367,6,0.96
+477,Project_477,IoT Implementation,Low,5,17,19,11243,12681,18,0.87
+478,Project_478,Cybersecurity,Low,4,17,22,15141,14805,21,0.97
+479,Project_479,Web Development,High,11,23,9,29623,28870,7,0.95
+480,Project_480,Mobile App,High,11,17,10,29697,29558,10,1.0
+481,Project_481,Cybersecurity,Low,6,17,19,12654,11491,21,0.9
+482,Project_482,IoT Implementation,Medium,11,21,7,19590,18807,5,0.93
+483,Project_483,Web Development,Medium,7,21,7,21280,23005,5,0.89
+484,Project_484,Cybersecurity,Low,11,14,17,13533,13121,15,0.96
+485,Project_485,Cybersecurity,Low,5,9,12,11994,11927,10,0.98
+486,Project_486,Web Development,Low,9,14,5,11889,10643,5,0.9
+487,Project_487,Web Development,Low,7,15,19,12829,12742,17,0.98
+488,Project_488,AI/ML,Medium,13,9,4,22583,22056,4,0.98
+489,Project_489,Cybersecurity,High,5,21,17,27690,26679,15,0.95
+490,Project_490,Data Science,Low,9,18,13,14573,13836,11,0.93
+491,Project_491,Cybersecurity,Medium,3,22,19,17269,17037,18,0.98
+492,Project_492,Mobile App,Low,7,9,13,13129,12096,13,0.92
+493,Project_493,Cybersecurity,Medium,9,6,11,22508,23993,12,0.92
+494,Project_494,AI/ML,High,10,22,5,31821,32321,5,0.98
+495,Project_495,Cloud Migration,Medium,7,17,5,17832,16702,3,0.9
+496,Project_496,Cybersecurity,Low,5,13,22,13163,12846,21,0.97
+497,Project_497,Data Science,High,5,17,7,29630,30228,5,0.95
+498,Project_498,Web Development,High,3,14,22,27684,29114,21,0.94
+499,Project_499,IoT Implementation,Low,13,19,16,14109,15809,15,0.87
+500,Project_500,Web Development,Low,5,5,13,11698,10655,11,0.9
